@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="A selection of projects by scgon, from Formula 1 predictions to music and games."
+      content="Projects by scgon: Formula 1 predictions, a tabla sequencer, browser games, and a sign language classifier."
     >
-    <title>Selected Projects — scgon</title>
+    <title>My Projects · scgon</title>
     <style>
       :root {
         color-scheme: light;
@@ -41,7 +41,8 @@
       }
 
       header {
-        padding: 5.5rem 0 3rem;
+        padding: 4.5rem 0 2.5rem;
+        text-align: center;
       }
 
       .eyebrow {
@@ -54,30 +55,21 @@
       }
 
       h1 {
-        max-width: 700px;
         margin: 0;
-        font-size: clamp(2.6rem, 8vw, 5rem);
-        letter-spacing: -0.065em;
-        line-height: 1.02;
-      }
-
-      .intro {
-        max-width: 560px;
-        margin: 1.25rem 0 0;
-        color: var(--muted);
-        font-size: 1.1rem;
+        font-size: clamp(2.25rem, 6vw, 3.25rem);
+        letter-spacing: -0.03em;
+        line-height: 1.1;
       }
 
       .projects {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 1rem;
         padding-bottom: 4rem;
       }
 
       .project {
         display: flex;
-        min-height: 270px;
         flex-direction: column;
         padding: 1.5rem;
         border: 1px solid var(--line);
@@ -85,11 +77,11 @@
         background: var(--card);
       }
 
-      .project-number {
-        margin: 0 0 1.25rem;
+      .project .category {
+        margin: 0 0 0.5rem;
         color: var(--accent);
         font-size: 0.8rem;
-        font-weight: 700;
+        font-weight: 600;
       }
 
       h2 {
@@ -141,6 +133,7 @@
         border-top: 1px solid var(--line);
         color: var(--muted);
         font-size: 0.9rem;
+        text-align: center;
       }
 
       footer a {
@@ -149,13 +142,13 @@
         text-underline-offset: 0.2em;
       }
 
-      @media (max-width: 560px) {
+      @media (max-width: 640px) {
         header {
-          padding-top: 3.5rem;
+          padding-top: 3rem;
         }
 
-        .project {
-          min-height: 0;
+        .projects {
+          grid-template-columns: 1fr;
         }
       }
     </style>
@@ -163,22 +156,18 @@
   <body>
     <div class="page">
       <header>
-        <p class="eyebrow">scgon · selected work</p>
-        <h1>Projects built with curiosity.</h1>
-        <p class="intro">
-          A few of my favorite projects, exploring data, rhythm, and the web.
-        </p>
+        <p class="eyebrow">scgon</p>
+        <h1>My Projects</h1>
       </header>
 
       <main>
         <section class="projects" aria-label="Selected projects">
           <article class="project">
-            <p class="project-number">01 / Data &amp; machine learning</p>
+            <p class="category">Data &amp; machine learning</p>
             <h2>Formula 1 Race &amp; Grid Predictor</h2>
             <p>
-              A collection of tools that use historical Formula 1 data and
-              machine learning to predict race results, qualifying grids,
-              championship standings, and more.
+              Tools that use past Formula 1 data and machine learning to predict
+              race results, qualifying grids, championship standings, and more.
             </p>
             <ul class="tags" aria-label="Technologies">
               <li>Python</li>
@@ -186,17 +175,17 @@
               <li>FastF1</li>
             </ul>
             <div class="links">
-              <a href="https://github.com/scgon/Formula1RaceAndGridPredictor" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+              <a href="https://formula1predictions.streamlit.app/" target="_blank" rel="noopener noreferrer">Try the predictor ↗</a>
+              <a href="https://github.com/scgon/Formula1RaceAndGridPredictor"target="_blank" rel="noopener noreferrer">Code ↗</a>
             </div>
           </article>
 
           <article class="project">
-            <p class="project-number">02 / Music &amp; interaction</p>
+            <p class="category">Music</p>
             <h2>Tabla Beat Sequencer</h2>
             <p>
-              A browser-based rhythm sequencer for creating and playing Indian
-              tabla patterns, with taal presets and real-time sound generated
-              using the Web Audio API.
+              Build and play Indian tabla patterns in the browser. It has taal
+              presets and generates the sound live with the Web Audio API.
             </p>
             <ul class="tags" aria-label="Technologies">
               <li>HTML</li>
@@ -205,17 +194,16 @@
             </ul>
             <div class="links">
               <a href="https://tabla-sequencer.pages.dev/" target="_blank" rel="noopener noreferrer">Try the sequencer ↗</a>
-              <a href="https://github.com/scgon/tabla-beat-sequencer" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+              <a href="https://github.com/scgon/tabla-beat-sequencer" target="_blank" rel="noopener noreferrer">Code ↗</a>
             </div>
           </article>
 
           <article class="project">
-            <p class="project-number">03 / Games &amp; web development</p>
+            <p class="category">Games</p>
             <h2>IB MYP Games</h2>
             <p>
-              A JavaScript project that grew into a small collection of
-              browser games, including Tic-Tac-Toe, Wordle, Memory Match, and
-              Snake.
+              A JavaScript project that grew into a small set of browser games,
+              including Tic-Tac-Toe, Wordle, Memory Match, and Snake.
             </p>
             <ul class="tags" aria-label="Technologies">
               <li>JavaScript</li>
@@ -224,17 +212,16 @@
             </ul>
             <div class="links">
               <a href="https://myp-26.pages.dev/" target="_blank" rel="noopener noreferrer">Play the games ↗</a>
-              <a href="https://github.com/scgon/myp-26" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+              <a href="https://github.com/scgon/myp-26" target="_blank" rel="noopener noreferrer">Code ↗</a>
             </div>
           </article>
 
           <article class="project">
-            <p class="project-number">04 / AI &amp; data science</p>
+            <p class="category">Machine learning</p>
             <h2>UCSD COSMOS Sign Language Classifier</h2>
             <p>
-              A UCSD COSMOS final project comparing convolutional neural
-              networks, an MLP, and classical machine-learning models for
-              classifying hand-sign images from the Sign Language MNIST dataset.
+              My UCSD COSMOS final project. It compares CNNs, an MLP, and
+              classical models at reading hand signs from Sign Language MNIST.
             </p>
             <ul class="tags" aria-label="Technologies">
               <li>Python</li>
@@ -243,7 +230,7 @@
             </ul>
             <div class="links">
               <a href="https://colab.research.google.com/github/scgon/UCSD-COSMOS-2026-Final-Project/blob/main/COSMOS_Final_Project_scgon.ipynb" target="_blank" rel="noopener noreferrer">Open in Colab ↗</a>
-              <a href="https://github.com/scgon/UCSD-COSMOS-2026-Final-Project" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+              <a href="https://github.com/scgon/UCSD-COSMOS-2026-Final-Project" target="_blank" rel="noopener noreferrer">Code ↗</a>
             </div>
           </article>
         </section>
