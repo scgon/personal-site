@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Barn body and gambrel roof -->
+  <path fill="#c0392b" d="M4 14 8 6l8-4 8 4 4 8v17H4z"/>
+  <path fill="none" stroke="#5a2a20" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M2 15 7 6l9-4.5L25 6l5 9"/>
+  <!-- Hayloft window -->
+  <rect x="13" y="8" width="6" height="5" fill="#fff"/>
+  <!-- Door with cross bracing -->
+  <path fill="#7b241c" stroke="#fff" stroke-width="1.5" d="M9.75 18.75h12.5V31H9.75z"/>
+  <path stroke="#fff" stroke-width="1.5" d="m10 19 12 12m0-12L10 31"/>
+</svg>
