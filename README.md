@@ -4,4 +4,4 @@ My personal website.
 
 ## Live site
 
-https://scgon.pages.dev
+https://scgon.dev
